@@ -1,5 +1,8 @@
 # Agent Instructions
 
+> **Public repository.** Code, commits, issues and PRs here are public: keep
+> secrets, credentials, private IPs or paths, and personal context out of them.
+
 Whenever possible, follow test-driven development (TDD); prefer TDD whenever practical.
 
 This is a small educational project created for a YouTube video and learning.
