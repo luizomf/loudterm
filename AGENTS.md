@@ -9,6 +9,9 @@ support within what the video teaches.
 
 Tests: `uv run pytest`.
 
+Before you stop, finished or not, commit your own changes (new files too) and
+push to `main`: a dirty or unpushed checkout stalls sync between machines.
+
 ## Agent skills
 
 ### Issue tracker
