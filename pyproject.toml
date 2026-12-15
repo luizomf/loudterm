@@ -46,6 +46,7 @@ Issues = "https://github.com/luizomf/loudterm/issues"
 loudterm = "loudterm.cli:main"
 
 [tool.uv]
+exclude-newer = "7 days"
 # Cython 3.3.0 crashes while building curated-tokenizers 0.0.9 (issue #4).
 build-constraint-dependencies = ["Cython==3.2.4"]
 
